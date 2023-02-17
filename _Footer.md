@@ -62,7 +62,7 @@ The `content` folder in the Hugo Research Group repository appears to contain se
 
 Each of these sub-folders likely contains files in a specific format, such as Markdown or HTML, that define the content for the corresponding pages on the website. The Hugo platform uses these files to build the website and generate the corresponding pages.
 
-## How to pull a request
+## How to Pull a Request
 To create a pull request using GitHub Desktop, follow these steps:
 
 1. Open GitHub Desktop and sign in to your GitHub account.
