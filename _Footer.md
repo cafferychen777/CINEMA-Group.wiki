@@ -1,6 +1,6 @@
 # Updating Information in the CINEMA Research Group Repository
 
-This tutorial will guide you through the process of updating information in the Hugo Research Group repository using GitHub Desktop.
+This tutorial will guide you through the process of updating information in the CINEMA Research Group repository using GitHub Desktop.
 
 ## Prerequisites
 
